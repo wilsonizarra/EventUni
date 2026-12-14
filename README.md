@@ -73,13 +73,22 @@ EventUni/
 │
 ├── backend/
 │   ├── app.py
-│   
+│   └── requirements.txt
 │
 ├── public/
 │
 ├── src/
 │   ├── components/
+│   │   ├── Dashboard.jsx
+│   │   ├── Events.jsx
+│   │   ├── Header.jsx
+│   │   ├── Participants.jsx
+│   │   ├── Registrations.jsx
+│   │   └── Sidebar.jsx
+│   │
 │   ├── __tests__/
+│   │   └── App.test.jsx
+│   │
 │   ├── App.jsx
 │   ├── App.css
 │   ├── api.js
@@ -87,41 +96,67 @@ EventUni/
 │   ├── main.jsx
 │   └── setupTests.js
 │
+├── .gitignore
+├── babel.config.cjs
+├── jest.config.cjs
 ├── package.json
 ├── package-lock.json
+├── index.html
 ├── README.md
 └── vite.config.js
-
 6. Instalación y ejecución
 
-Para ejecutar el proyecto desde otra computadora, primero se debe descargar el repositorio:
+Para ejecutar EventUni desde otra computadora, primero se debe descargar el proyecto desde mi repositorio de GitHub.
+
+Descargar el proyecto
 
 git clone https://github.com/wilsonizarra/EventUni.git
 cd EventUni
-Instalar las dependencias del frontend:
+
+Instalar las dependencias del frontend
+
+Una vez dentro de la carpeta principal, instalar las dependencias necesarias:
 
 npm install
 
-Preparar el backend:
-Desde la carpeta principal, ingresar a backend:
+Preparar el backend
+
+Ingresar a la carpeta backend y crear el entorno virtual de Python:
 
 cd backend
 py -m venv venv
+
+Después, instalar las dependencias:
+
 .\venv\Scripts\python.exe -m pip install -r requirements.txt
 
-Iniciar el servidor backend:
+Iniciar el servidor backend
 
 Desde la carpeta backend, ejecutar:
 
 .\venv\Scripts\python.exe app.py
 
-Iniciar el frontend:
-Abrir otra terminal en la carpeta principal del proyecto y ejecutar:
+El servidor quedará ejecutándose y permitirá la comunicación con el frontend.
+
+### Preparar el backend
+
+Ingresar a la carpeta backend y crear el entorno virtual:
+cd backend
+py -m venv venv
+
+Instalar las dependencias:
+.\venv\Scripts\python.exe -m pip install -r requirements.txt
+
+Iniciar el frontend
+
+Abrir una segunda terminal en la carpeta principal del proyecto y ejecutar:
 
 npm run dev
 
-Después, ingresar desde el navegador a:
+Finalmente, abrir el navegador e ingresar a:
+
 http://localhost:5173/
 
-Repositorio del proyecto:
+Repositorio del proyecto
+
 https://github.com/wilsonizarra/EventUni
