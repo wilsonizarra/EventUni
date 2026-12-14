@@ -73,7 +73,7 @@ EventUni/
 │
 ├── backend/
 │   ├── app.py
-│   └── requirements.txt
+│   
 │
 ├── public/
 │
